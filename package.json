@@ -1,0 +1,8 @@
+{
+  "name": "welcome_to_te-tests",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node run-tests.js"
+  }
+}
